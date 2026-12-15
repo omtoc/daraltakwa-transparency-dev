@@ -1,0 +1,21 @@
+{
+  "header": {
+    "seq": 156,
+    "prevCheckpointHash": "790ff05d6becff1343536718803ce74eed2efa67f489d5e498f522cc021a5095",
+    "merkleRoot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checkpointHash": "754fd58498cfc330047a3792f90f87293bb38475459836c0a806064765072b9a",
+    "eventCount": 0,
+    "counts": {
+      "donation": 0,
+      "transition": 0,
+      "disbursement": 0,
+      "report": 0,
+      "return": 0
+    },
+    "window": {
+      "fromExclusiveMillis": 1797289504849,
+      "toInclusiveMillis": 1797375904763
+    }
+  },
+  "events": []
+}
